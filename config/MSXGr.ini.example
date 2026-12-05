@@ -1,0 +1,5 @@
+; Copia aquest fitxer com a MSXGr.ini al costat de MSXGr.dll per canviar els valors per defecte.
+cache_line=1024
+flush_ms=2
+grace_ms=2
+debug=0

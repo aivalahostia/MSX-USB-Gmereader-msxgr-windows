@@ -1,0 +1,15 @@
+LIBRARY MSXGr
+EXPORTS
+    MSXGR_Err2Str
+    MSXGR_GetSlotStatus
+    MSXGR_GetVersion
+    MSXGR_Init
+    MSXGR_OpenReplacement
+    MSXGR_IsSlotEnable
+    MSXGR_ReadIO
+    MSXGR_ReadMemory
+    MSXGR_SetDebugMode
+    MSXGR_SetEventNotification
+    MSXGR_Uninit
+    MSXGR_WriteIO
+    MSXGR_WriteMemory

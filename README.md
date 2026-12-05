@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/34938042/README.md)
 # msxgr-windows
 
 **`MSXGr.dll` de substitució per al MSX Game Reader d'ASCII / Sunrise a Windows 11, per usar-lo amb blueMSX.**
